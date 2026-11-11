@@ -487,7 +487,6 @@ mod tests {
         assert!(excludes.is_excluded(rel("repos"), Some(true)));
     }
 
-
     #[test]
     fn jsonc_string_containing_slashes_is_not_a_comment() {
         let dir = temp_workdir();
